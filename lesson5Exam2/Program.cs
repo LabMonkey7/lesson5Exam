@@ -1,11 +1,11 @@
-﻿Console.WriteLine(“Please enter a positive number: “)
-n = int.Parse(Console.ReadLine())
+﻿
 
-While(n>0)
+Console.WriteLine("Please enter a positive number: ");
+int n = int.Parse(Console.ReadLine());
+
+while(n <= 0)
 {
-	Console.WriteLine(”You entered a number greater than 0”)
+	Console.WriteLine($"The number {n} is not great than 0, Please enter a new number: ");
+    n = int.Parse(Console.ReadLine());
 }
-Else 
-{
-	Console.WirteLine(“Please enter a number greater than 0”)
-}
+Console.WriteLine($"The number {n} is greater than 0.");

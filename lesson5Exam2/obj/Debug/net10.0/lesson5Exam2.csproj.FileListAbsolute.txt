@@ -12,3 +12,4 @@
 /Users/jaidenfraser/Desktop/Tutoring/Lesson 5/Lesson 5 Exam/lesson5Exam2/obj/Debug/net10.0/lesson5Exam2.pdb
 /Users/jaidenfraser/Desktop/Tutoring/Lesson 5/Lesson 5 Exam/lesson5Exam2/obj/Debug/net10.0/lesson5Exam2.genruntimeconfig.cache
 /Users/jaidenfraser/Desktop/Tutoring/Lesson 5/Lesson 5 Exam/lesson5Exam2/obj/Debug/net10.0/ref/lesson5Exam2.dll
+/Users/jaidenfraser/Desktop/Tutoring/Lesson 5/Lesson 5 Exam/lesson5Exam2/obj/Debug/net10.0/lesson5Exam2.sourcelink.json
